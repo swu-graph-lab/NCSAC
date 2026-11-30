@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper when using this implementation."
+type: software
+title: "NCSAC implementation"
+repository-code: "https://github.com/swu-graph-lab/NCSAC"
+authors:
+  - family-names: "Lin"
+    given-names: "Longlong"
+  - family-names: "Li"
+    given-names: "Quanao"
+  - family-names: "Qiao"
+    given-names: "Miao"
+  - family-names: "Wang"
+    given-names: "Zeli"
+  - family-names: "Zhao"
+    given-names: "Jin"
+  - family-names: "Li"
+    given-names: "Rong-Hua"
+  - family-names: "Luo"
+    given-names: "Xin"
+  - family-names: "Jia"
+    given-names: "Tao"
+preferred-citation:
+  type: article
+  title: "NCSAC: Effective Neural Community Search via Attribute-Augmented Conductance"
+  authors:
+    - family-names: "Lin"
+      given-names: "Longlong"
+    - family-names: "Li"
+      given-names: "Quanao"
+    - family-names: "Qiao"
+      given-names: "Miao"
+    - family-names: "Wang"
+      given-names: "Zeli"
+    - family-names: "Zhao"
+      given-names: "Jin"
+    - family-names: "Li"
+      given-names: "Rong-Hua"
+    - family-names: "Luo"
+      given-names: "Xin"
+    - family-names: "Jia"
+      given-names: "Tao"
+  year: 2026
+  journal: "IEEE Transactions on Knowledge and Data Engineering"
+  volume: "38"
+  issue: "2"
+  start: 1221
+  end: 1235
+  doi: "10.1109/TKDE.2025.3630626"
